@@ -1,0 +1,7 @@
+.*
+!.gitignore
+!.gitmodules
+!.gitattributes
+
+__pycache__/
+*.pyc
